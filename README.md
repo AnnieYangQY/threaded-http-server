@@ -1,6 +1,22 @@
+<div align="center">
+
 # Multi-threaded HTTP Web Server
 
+**A small socket-based server that explores how HTTP works under the hood.**
+
+`Python · TCP sockets · Concurrent connections`
+
+[Features](#features) · [Run](#run) · [Design](#design)
+
+</div>
+
+---
+
 An educational static web server built from Python's standard-library sockets. Each accepted TCP connection is handled by a separate daemon thread. The project explores HTTP request parsing, response headers, conditional requests, persistent connections and access logging without using a high-level HTTP server framework.
+
+![Diagram of a client request passing through the accept loop and connection worker to static files](server-architecture.svg)
+
+<p align="center"><sub>One connection, one worker · built with Python standard-library sockets</sub></p>
 
 ## Features
 
